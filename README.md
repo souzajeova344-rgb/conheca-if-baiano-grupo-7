@@ -1,8 +1,37 @@
 # Conheça o IF Baiano — Grupo 7
 
+
 ## Sobre o projeto
 
-Projeto acadêmico desenvolvido na disciplina de Web I, com o objetivo de divulgar as produções literárias, didáticas, artísticas e culturais dos professores e técnicos do IF Baiano — Campus Senhor do Bonfim.
+Projeto acadêmico desenvolvido na disciplina de Web I, com o
+objetivo de divulgar as produções dos professores e técnicos
+do IF Baiano — Campus Senhor do Bonfim.
+
+## Tema original
+
+Produções literárias, didáticas, artísticas e culturais.
+
+## Delimitação do conteúdo
+
+Durante o levantamento de informações, a equipe conseguiu
+reunir apenas materiais referentes às produções literárias
+do campus.
+
+Dessa forma, propõe-se concentrar o desenvolvimento do site
+na divulgação do acervo literário, organizando as obras
+por seus respectivos autores.
+
+A delimitação do conteúdo está sujeita à validação do professor.
+
+## Objetivos específicos
+
+- Divulgar as produções literárias do campus.
+- Valorizar os autores e suas respectivas obras.
+- Organizar o acervo literário por autor.
+- Facilitar o acesso às informações.
+- Desenvolver um site acessível e responsivo.
+- Possibilitar futuras ampliações do acervo.
+
 
 ## Integrantes
 

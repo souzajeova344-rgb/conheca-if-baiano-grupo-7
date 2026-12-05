@@ -1,0 +1,779 @@
+
+/* ==========================================
+   CONHEÇA O IF BAIANO — GRUPO 7
+   Identidade visual e estilização do site
+========================================== */
+
+:root {
+    --verde-escuro: #154734;
+    --verde-profundo: #043b27;
+    --verde-principal: #2f9e41;
+    --verde-claro: #e1f0e3;
+    --vermelho: #c81925;
+    --fundo: #f5f7f6;
+    --branco: #ffffff;
+    --texto: #202820;
+    --texto-secundario: #53615a;
+    --borda: #dfe7e1;
+    --sombra: 0 8px 24px rgba(21, 71, 52, .08);
+}
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 115px;
+}
+
+body {
+    font-family: "Inter", Arial, sans-serif;
+    color: var(--texto);
+    background: var(--fundo);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: "Montserrat", Arial, sans-serif;
+    line-height: 1.2;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a:focus-visible {
+    outline: 3px solid #58c66b;
+    outline-offset: 5px;
+}
+
+.container {
+    width: min(92%, 1280px);
+    margin-inline: auto;
+}
+
+/* ==========================================
+   CABEÇALHO INSTITUCIONAL
+========================================== */
+
+.cabecalho {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: linear-gradient(
+        110deg,
+        #06452e,
+        #033623
+    );
+    color: var(--branco);
+    border-bottom: 5px solid var(--vermelho);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, .12);
+}
+
+.cabecalho-conteudo {
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+/* IDENTIFICAÇÃO INSTITUCIONAL */
+
+.marca {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 22px;
+    flex-shrink: 0;
+}
+
+.marca-institucional {
+    display: flex;
+    align-items: center;
+    padding-right: 22px;
+    border-right: 1px solid rgba(255,255,255,.65);
+}
+
+.logo-institucional {
+    width: 165px;
+    height: auto;
+    max-height: 75px;
+    object-fit: contain;
+    border-radius: 0;
+    background: transparent;
+}
+
+/* Tratamento da parte escura do logotipo.
+   Requer uma imagem PNG transparente. */
+
+.logo-institucional {
+    filter: none;
+}
+
+.marca-projeto {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 3px;
+}
+
+.marca-projeto strong {
+    display: block;
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #ffffff;
+}
+
+.marca-projeto span {
+    display: block;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: #e4eee7;
+}
+
+/* MENU DE NAVEGAÇÃO */
+
+.menu {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.menu a {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 13px;
+    border-radius: 9px;
+    white-space: nowrap;
+    transition: background .25s ease,
+                transform .25s ease;
+}
+
+.menu a:hover {
+    background: rgba(255,255,255,.12);
+}
+
+.menu a.ativo {
+    background: #187b32;
+    box-shadow: 0 3px 8px rgba(0,0,0,.12);
+}
+
+/* ==========================================
+   BANNER PRINCIPAL
+========================================== */
+
+.hero {
+    padding: 55px 0;
+    overflow: hidden;
+    background: linear-gradient(
+        120deg,
+        #ffffff 45%,
+        #eff5f0 100%
+    );
+}
+
+.hero-conteudo {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.etiqueta {
+    display: inline-block;
+    padding: 7px 16px;
+    margin-bottom: 18px;
+    background: #d9efdc;
+    color: var(--verde-escuro);
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: .4px;
+}
+
+.hero h1 {
+    color: var(--verde-profundo);
+    font-size: clamp(36px, 4.2vw, 60px);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -1.8px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 550px;
+    color: var(--texto-secundario);
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.hero-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+/* BOTÕES */
+
+.botao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 23px;
+    border-radius: 8px;
+    border: 2px solid var(--verde-escuro);
+    font-size: 14px;
+    font-weight: 700;
+    transition: transform .2s ease,
+                background .2s ease,
+                box-shadow .2s ease;
+}
+
+.botao:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--sombra);
+}
+
+.botao-principal {
+    color: var(--branco);
+    background: linear-gradient(
+        135deg,
+        #16773a,
+        #06452e
+    );
+    box-shadow: 0 5px 12px rgba(21,71,52,.18);
+}
+
+.botao-principal:hover {
+    background: var(--verde-profundo);
+}
+
+.botao-secundario {
+    color: var(--verde-escuro);
+    background: transparent;
+}
+
+.botao-secundario:hover {
+    background: var(--verde-claro);
+}
+
+/* FOTOGRAFIA DO CAMPUS */
+
+.hero-visual {
+    position: relative;
+    isolation: isolate;
+    padding: 25px 0;
+}
+
+.forma {
+    position: absolute;
+    z-index: -1;
+    width: 190px;
+    height: 145px;
+    border-radius: 40px;
+    transform: skewX(-15deg);
+}
+
+.forma-verde {
+    background: var(--verde-principal);
+    top: 0;
+    left: 0;
+}
+
+.forma-vermelha {
+    background: var(--vermelho);
+    bottom: 0;
+    right: 0;
+}
+
+.foto-campus {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    margin: 0 12px;
+    overflow: hidden;
+    border: 5px solid var(--branco);
+    border-radius: 65px 20px 65px 20px;
+    background: var(--verde-claro);
+    box-shadow: 0 18px 40px rgba(6,59,40,.15);
+}
+
+.foto-campus img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform .6s ease;
+}
+
+.foto-campus:hover img {
+    transform: scale(1.04);
+}
+
+/* ==========================================
+   PRODUÇÕES LITERÁRIAS
+========================================== */
+
+.literatura {
+    padding: 40px 0;
+    background: linear-gradient(
+        180deg,
+        #edf2ee,
+        #f2f5f3
+    );
+}
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.titulo-secao h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    font-size: clamp(26px, 3vw, 36px);
+    color: var(--verde-profundo);
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.titulo-secao h2::before,
+.titulo-secao h2::after {
+    content: "";
+    width: 40px;
+    height: 3px;
+    border-radius: 5px;
+    background: var(--vermelho);
+    flex-shrink: 0;
+}
+
+.titulo-secao p {
+    color: var(--texto-secundario);
+    font-size: 15px;
+}
+
+.literatura-card {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 30px;
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-bottom: 4px solid var(--verde-principal);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(21,71,52,.08);
+}
+
+.literatura-icone {
+    flex: 0 0 200px;
+    color: var(--verde-principal);
+    padding: 10px 35px 10px 15px;
+    border-right: 1px solid #a4c6ac;
+}
+
+.literatura-icone svg {
+    width: 100%;
+    max-height: 140px;
+}
+
+.literatura-texto h3 {
+    color: var(--verde-profundo);
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.literatura-texto p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.literatura-texto p + p {
+    margin-top: 10px;
+}
+
+/* ==========================================
+   AUTORES EM DESTAQUE
+========================================== */
+
+.autores {
+    padding: 40px 0 55px;
+    background: var(--fundo);
+}
+
+.autores-cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.autores-cabecalho h2 {
+    font-size: clamp(24px, 3vw, 32px);
+    color: var(--verde-profundo);
+    font-weight: 800;
+    border-left: 6px solid var(--verde-escuro);
+    padding-left: 14px;
+}
+
+.autores-cabecalho .botao {
+    padding: 8px 17px;
+}
+
+.autores-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.autor-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px;
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-bottom: 4px solid var(--verde-principal);
+    border-radius: 16px;
+    box-shadow: var(--sombra);
+    transition: transform .3s ease,
+                box-shadow .3s ease;
+}
+
+.autor-card:nth-child(2) {
+    border-bottom-color: var(--vermelho);
+}
+
+.autor-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(21,71,52,.15);
+}
+
+.autor-avatar {
+    flex: 0 0 100px;
+    height: 125px;
+    padding: 12px;
+    overflow: hidden;
+    border-radius: 18px;
+    background: linear-gradient(
+        135deg,
+        #e0f1e1,
+        #c6e3ca
+    );
+    display: grid;
+    place-items: center;
+}
+
+.autor-avatar svg {
+    width: 100%;
+    fill: var(--verde-escuro);
+}
+
+.autor-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.autor-etiqueta {
+    color: var(--verde-escuro);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .5px;
+}
+
+.autor-info h3 {
+    font-size: 19px;
+    font-weight: 800;
+    margin: 7px 0;
+}
+
+.autor-info p {
+    color: var(--texto-secundario);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.autor-info a {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--verde-escuro);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.autor-info a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================
+   RODAPÉ INSTITUCIONAL
+========================================== */
+
+.rodape {
+    background: linear-gradient(
+        110deg,
+        #06452e,
+        #033623
+    );
+    color: var(--branco);
+    padding: 35px 0 0;
+}
+
+.rodape-grid {
+    display: grid;
+    grid-template-columns: 1.3fr .8fr 1fr;
+    gap: 40px;
+    padding-bottom: 30px;
+}
+
+.rodape h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.rodape p,
+.rodape a {
+    font-size: 14px;
+    color: #d6e7dd;
+}
+
+.rodape-links a {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.rodape-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.rodape-final {
+    border-top: 1px solid rgba(255,255,255,.2);
+    text-align: center;
+    padding: 16px 0;
+}
+
+.rodape-final p {
+    font-size: 12px;
+}
+
+/* ==========================================
+   RESPONSIVIDADE
+========================================== */
+
+@media (max-width: 1150px) {
+
+    .cabecalho-conteudo {
+        flex-direction: column;
+        padding: 16px 0;
+        gap: 14px;
+    }
+
+    .menu {
+        justify-content: center;
+    }
+
+    .hero-conteudo {
+        gap: 30px;
+    }
+
+    .autores-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .cabecalho {
+        position: relative;
+    }
+
+    html {
+        scroll-padding-top: 20px;
+    }
+
+    .hero {
+        padding: 35px 0;
+    }
+
+    .hero-conteudo {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .hero h1 {
+        font-size: clamp(34px, 7vw, 48px);
+        letter-spacing: -1px;
+    }
+
+    .foto-campus {
+        border-radius: 35px 15px;
+    }
+
+    .forma {
+        width: 130px;
+        height: 100px;
+    }
+
+    .literatura-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding: 25px;
+    }
+
+    .literatura-icone {
+        flex: auto;
+        width: 110px;
+        border: none;
+        padding: 0;
+    }
+
+    .titulo-secao h2 {
+        gap: 10px;
+    }
+
+    .titulo-secao h2::before,
+    .titulo-secao h2::after {
+        width: 20px;
+    }
+
+    .autores-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .autores-cabecalho {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .rodape-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .marca {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .marca-institucional {
+        border: none;
+        padding: 0;
+    }
+
+    .logo-institucional {
+        width: 140px;
+    }
+
+    .marca-projeto {
+        align-items: center;
+        text-align: center;
+    }
+
+    .marca-projeto strong {
+        font-size: 20px;
+    }
+
+    .menu a {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .hero-botoes {
+        flex-direction: column;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .autor-card {
+        padding: 16px;
+    }
+
+    .autor-avatar {
+        flex-basis: 80px;
+        height: 100px;
+    }
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+
+    .foto-campus:hover img,
+    .autor-card:hover,
+    .botao:hover {
+        transform: none;
+    }
+}
+
+/* IDENTIDADE INSTITUCIONAL DO RODAPÉ */
+
+.rodape-identidade {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.rodape-logo {
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+}
+
+.rodape-identificacao {
+    border-left: 1px solid rgba(255,255,255,.5);
+    padding-left: 20px;
+}
+
+.rodape-identificacao h3 {
+    margin-bottom: 5px;
+}
+
+@media (max-width: 480px) {
+    .rodape-identidade {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .rodape-identificacao {
+        border-left: none;
+        padding-left: 0;
+    }
+}
